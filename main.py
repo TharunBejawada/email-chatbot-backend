@@ -1,6 +1,8 @@
-
+from dotenv import load_dotenv
+load_dotenv()
 from fastapi import FastAPI
 
+from app.db import init_db
 from app.api import email, report, chatbot
 
 app = FastAPI()
